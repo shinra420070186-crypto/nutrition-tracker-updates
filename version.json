@@ -1,12 +1,12 @@
 {
-  "versionName": "Nutrition-Tracker-v2.142.apk",
+  "versionName": "2.142",
   "versionCode": 144,
   "baseCode": 143,
-  "patchUrl": "https://raw.githubusercontent.com/shinra420070186-crypto/nutrition-tracker-updates/main/patches/vNutrition-Tracker-v2.141.apk-to-vNutrition-Tracker-v2.142.apk.patch",
-  "patchMirrorUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/vNutrition-Tracker-v2.142.apk/vNutrition-Tracker-v2.141.apk-to-vNutrition-Tracker-v2.142.apk.patch",
+  "patchUrl": "https://raw.githubusercontent.com/shinra420070186-crypto/nutrition-tracker-updates/main/patches/v2.141-to-v2.142.patch",
+  "patchMirrorUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.142/v2.141-to-v2.142.patch",
   "patchSha256": "a66848202a692663855c4afbf506ac5674281ea611a695d61dfc3a5d70172616",
   "patchSize": 1369976,
-  "apkUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/vNutrition-Tracker-v2.142.apk/Nutrition-Tracker-vNutrition-Tracker-v2.142.apk.apk",
+  "apkUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.142/Nutrition-Tracker-v2.142.apk",
   "apkSha256": "c42bec03bcdc35dd6550309aa203fd611d9ec21f699c28b2b254f60b399b2215",
   "apkSize": 5684368,
   "notes": [
