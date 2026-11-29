@@ -1,15 +1,15 @@
 {
-  "versionName": "2.140",
-  "versionCode": 142,
-  "baseCode": 141,
-  "patchUrl": "https://raw.githubusercontent.com/shinra420070186-crypto/nutrition-tracker-updates/main/patches/v2.139-to-v2.140.patch",
-  "patchMirrorUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.140/v2.139-to-v2.140.patch",
-  "patchSha256": "1a0dfb06956e6ca07737fe46443c27063d27ecf4ed92b6151de7774a119f4a70",
-  "patchSize": 1338570,
-  "apkUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.140/Nutrition-Tracker-v2.140.apk",
-  "apkSha256": "f3ef35c493bdc2f7d9b9481e57211d4b9c525150341da144c67813dda32073c7",
+  "versionName": "2.141",
+  "versionCode": 143,
+  "baseCode": 142,
+  "patchUrl": "https://raw.githubusercontent.com/shinra420070186-crypto/nutrition-tracker-updates/main/patches/v2.140-to-v2.141.patch",
+  "patchMirrorUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.141/v2.140-to-v2.141.patch",
+  "patchSha256": "0930a147953eeb32207a7d017e8bf6039a4983e711b576c030cbf3406aa1072a",
+  "patchSize": 1348094,
+  "apkUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.141/Nutrition-Tracker-v2.141.apk",
+  "apkSha256": "f1887870fd60f6ce15b6ee8c1446c0c2719fde5b6365f81ec47187fb2abb226e",
   "apkSize": 5672080,
   "notes": [
-    "Bug fix: logging a plain ingredient that appears inside a saved dish's name (like 'carrot' in 'pasta with carrot tomato onion') wrongly logged the whole dish. The food matcher now only binds a dish when your word is its first or last word \u2014 an ingredient in the middle of a name can no longer pull in the whole dish. Bonus: 'oil' now finds Cooking oil instead of matching the word inside Chapati's description"
+    "Bug fix: in a message naming two foods without 'and' (like '350g masar ki dal 290g rice'), one food could be judged using the other food's words \u2014 the rice was rejected as 'not a dal' and merged into the dal. Each food is now judged only on its own words in the message, in both the identity guard and the dish guard"
   ]
 }
