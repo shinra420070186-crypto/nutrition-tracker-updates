@@ -1,15 +1,15 @@
 {
-  "versionName": "2.142",
-  "versionCode": 144,
-  "baseCode": 143,
-  "patchUrl": "https://raw.githubusercontent.com/shinra420070186-crypto/nutrition-tracker-updates/main/patches/v2.141-to-v2.142.patch",
-  "patchMirrorUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.142/v2.141-to-v2.142.patch",
-  "patchSha256": "a66848202a692663855c4afbf506ac5674281ea611a695d61dfc3a5d70172616",
-  "patchSize": 1369976,
-  "apkUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.142/Nutrition-Tracker-v2.142.apk",
-  "apkSha256": "c42bec03bcdc35dd6550309aa203fd611d9ec21f699c28b2b254f60b399b2215",
-  "apkSize": 5684368,
+  "versionName": "2.143",
+  "versionCode": 145,
+  "baseCode": 144,
+  "patchUrl": "https://raw.githubusercontent.com/shinra420070186-crypto/nutrition-tracker-updates/main/patches/v2.142-to-v2.143.patch",
+  "patchMirrorUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.143/v2.142-to-v2.143.patch",
+  "patchSha256": "d5bcf3cb2b291a1953a17a81077c6fea57b2942bcbfc35b54f0e4324b162eaed",
+  "patchSize": 1383911,
+  "apkUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.143/Nutrition-Tracker-v2.143.apk",
+  "apkSha256": "c48043f32cac3ab2eb91c6af21aa61027680666e16bb72b036e081b3dfc65edb",
+  "apkSize": 5696656,
   "notes": [
-    "Rename saved foods from chat: 'rename masar ki daal to masoor ki dal' opens a Yes/No card; values, photo and totals unchanged."
+    "Peel foods now ask every time with a tappable card in chat: 'Banana was?' Peeled / Unpeeled, each showing the grams it will count. No more silent conversion."
   ]
 }
