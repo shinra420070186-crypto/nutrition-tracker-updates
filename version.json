@@ -1,15 +1,15 @@
 {
-  "versionName": "2.143",
-  "versionCode": 145,
-  "baseCode": 144,
-  "patchUrl": "https://raw.githubusercontent.com/shinra420070186-crypto/nutrition-tracker-updates/main/patches/v2.142-to-v2.143.patch",
-  "patchMirrorUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.143/v2.142-to-v2.143.patch",
-  "patchSha256": "d5bcf3cb2b291a1953a17a81077c6fea57b2942bcbfc35b54f0e4324b162eaed",
-  "patchSize": 1383911,
-  "apkUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.143/Nutrition-Tracker-v2.143.apk",
-  "apkSha256": "c48043f32cac3ab2eb91c6af21aa61027680666e16bb72b036e081b3dfc65edb",
+  "versionName": "2.144",
+  "versionCode": 146,
+  "baseCode": 145,
+  "patchUrl": "https://raw.githubusercontent.com/shinra420070186-crypto/nutrition-tracker-updates/main/patches/v2.143-to-v2.144.patch",
+  "patchMirrorUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.144/v2.143-to-v2.144.patch",
+  "patchSha256": "59d490a7eb8f41fdaf1c407682a79c942b9dbe5fc2a2f3ddf236603059b58608",
+  "patchSize": 1371620,
+  "apkUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.144/Nutrition-Tracker-v2.144.apk",
+  "apkSha256": "d68ef4ba223731b27126eea2cd7e22709c86bd9c461874edf3a865ed29f84b3e",
   "apkSize": 5696656,
   "notes": [
-    "Peel foods now ask every time with a tappable card in chat: 'Banana was?' Peeled / Unpeeled, each showing the grams it will count. No more silent conversion."
+    "Peel question now also fires when the weight is written without the 'g' (e.g. '319 banana')."
   ]
 }
