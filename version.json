@@ -1,15 +1,15 @@
 {
-  "versionName": "2.145",
-  "versionCode": 147,
-  "baseCode": 146,
-  "patchUrl": "https://raw.githubusercontent.com/shinra420070186-crypto/nutrition-tracker-updates/main/patches/v2.144-to-v2.145.patch",
-  "patchMirrorUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.145/v2.144-to-v2.145.patch",
-  "patchSha256": "8460d0f2375887a65f6ca5a9c01d238a529437ba7990ca6d30eed52d279db595",
-  "patchSize": 1383467,
-  "apkUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.145/Nutrition-Tracker-v2.145.apk",
-  "apkSha256": "86800bf4990be6744e29acf528d7ec74c0c331d672505a832f18dffa9a89c6a4",
-  "apkSize": 5700752,
+  "versionName": "2.146",
+  "versionCode": 148,
+  "baseCode": 147,
+  "patchUrl": "https://raw.githubusercontent.com/shinra420070186-crypto/nutrition-tracker-updates/main/patches/v2.145-to-v2.146.patch",
+  "patchMirrorUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.146/v2.145-to-v2.146.patch",
+  "patchSha256": "071f11ede6d8debd68da768b7bcc59e2555d08a2d4ef41b4ac56baa8806b0260",
+  "patchSize": 1404797,
+  "apkUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.146/Nutrition-Tracker-v2.146.apk",
+  "apkSha256": "df241a08aefea553cd47e0b8962382a3c93605412642921f4d230808cf4c21c1",
+  "apkSize": 5717136,
   "notes": [
-    "Fixed: an unanswered question from an earlier day (e.g. a food's piece weight) could keep re-appearing and block new meals. Questions now step aside for a new message and expire the next day."
+    "Spelling-tolerant food matching (Hinglish variants + small typos now find the right food), and a meal sheet can no longer open with a food silently missing \u2014 anything unmatched asks first. Food book cleaned and baked in for new installs."
   ]
 }
