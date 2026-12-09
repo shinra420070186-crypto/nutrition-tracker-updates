@@ -1,15 +1,15 @@
 {
-  "versionName": "2.146",
-  "versionCode": 148,
-  "baseCode": 147,
-  "patchUrl": "https://raw.githubusercontent.com/shinra420070186-crypto/nutrition-tracker-updates/main/patches/v2.145-to-v2.146.patch",
-  "patchMirrorUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.146/v2.145-to-v2.146.patch",
-  "patchSha256": "071f11ede6d8debd68da768b7bcc59e2555d08a2d4ef41b4ac56baa8806b0260",
-  "patchSize": 1404797,
-  "apkUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.146/Nutrition-Tracker-v2.146.apk",
-  "apkSha256": "df241a08aefea553cd47e0b8962382a3c93605412642921f4d230808cf4c21c1",
+  "versionName": "2.147",
+  "versionCode": 149,
+  "baseCode": 148,
+  "patchUrl": "https://raw.githubusercontent.com/shinra420070186-crypto/nutrition-tracker-updates/main/patches/v2.146-to-v2.147.patch",
+  "patchMirrorUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.147/v2.146-to-v2.147.patch",
+  "patchSha256": "e6df83288dcfdccc96283627edd3b6b398188015303bd02890feab7a82da234f",
+  "patchSize": 1395397,
+  "apkUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.147/Nutrition-Tracker-v2.147.apk",
+  "apkSha256": "c31fa7fc310bd7356313c091b9b3189d6459acb70c87d79393825bee8c465aea",
   "apkSize": 5717136,
   "notes": [
-    "Spelling-tolerant food matching (Hinglish variants + small typos now find the right food), and a meal sheet can no longer open with a food silently missing \u2014 anything unmatched asks first. Food book cleaned and baked in for new installs."
+    "Coach fix: it will no longer suggest cooking oil, sugar or flour as foods to eat \u2014 those are ingredients, not meals."
   ]
 }
