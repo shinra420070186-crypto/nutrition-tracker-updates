@@ -1,15 +1,15 @@
 {
-  "versionName": "2.147",
-  "versionCode": 149,
-  "baseCode": 148,
-  "patchUrl": "https://raw.githubusercontent.com/shinra420070186-crypto/nutrition-tracker-updates/main/patches/v2.146-to-v2.147.patch",
-  "patchMirrorUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.147/v2.146-to-v2.147.patch",
-  "patchSha256": "e6df83288dcfdccc96283627edd3b6b398188015303bd02890feab7a82da234f",
-  "patchSize": 1395397,
-  "apkUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.147/Nutrition-Tracker-v2.147.apk",
-  "apkSha256": "c31fa7fc310bd7356313c091b9b3189d6459acb70c87d79393825bee8c465aea",
-  "apkSize": 5717136,
+  "versionName": "2.148",
+  "versionCode": 150,
+  "baseCode": 149,
+  "patchUrl": "https://raw.githubusercontent.com/shinra420070186-crypto/nutrition-tracker-updates/main/patches/v2.147-to-v2.148.patch",
+  "patchMirrorUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.148/v2.147-to-v2.148.patch",
+  "patchSha256": "16c8ba8c38fe67e52834c4cd9e9598c0581e6536ae548caed661ab4bddda74e4",
+  "patchSize": 1414527,
+  "apkUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.148/Nutrition-Tracker-v2.148.apk",
+  "apkSha256": "95927270707ea0c44cd681510d4cbf1153d7caebf49bc5755ffe8f50a2829f90",
+  "apkSize": 5729424,
   "notes": [
-    "Coach fix: it will no longer suggest cooking oil, sugar or flour as foods to eat \u2014 those are ingredients, not meals."
+    "Typing hardening: fused words like milk500g, 2banana, 0.5kg, 500ml, aadha/ek/do, aur, meal 2 me dalo and more all read correctly now. Full audit pass \u2014 no more glitches from how you type."
   ]
 }
