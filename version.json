@@ -1,15 +1,15 @@
 {
-  "versionName": "2.148",
-  "versionCode": 150,
-  "baseCode": 149,
-  "patchUrl": "https://raw.githubusercontent.com/shinra420070186-crypto/nutrition-tracker-updates/main/patches/v2.147-to-v2.148.patch",
-  "patchMirrorUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.148/v2.147-to-v2.148.patch",
-  "patchSha256": "16c8ba8c38fe67e52834c4cd9e9598c0581e6536ae548caed661ab4bddda74e4",
-  "patchSize": 1414527,
-  "apkUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.148/Nutrition-Tracker-v2.148.apk",
-  "apkSha256": "95927270707ea0c44cd681510d4cbf1153d7caebf49bc5755ffe8f50a2829f90",
-  "apkSize": 5729424,
+  "versionName": "2.149",
+  "versionCode": 151,
+  "baseCode": 150,
+  "patchUrl": "https://raw.githubusercontent.com/shinra420070186-crypto/nutrition-tracker-updates/main/patches/v2.148-to-v2.149.patch",
+  "patchMirrorUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.149/v2.148-to-v2.149.patch",
+  "patchSha256": "17a8de905d1a2391cf73eaab4e8624cf856a5f8ba04b15f992c9ecc2a6e8f1d6",
+  "patchSize": 1422291,
+  "apkUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.149/Nutrition-Tracker-v2.149.apk",
+  "apkSha256": "0f7eadf3fae324a51f46537582aa3cdf41f7b19dfc31b185e25115cc4eca5f33",
+  "apkSize": 5733520,
   "notes": [
-    "Typing hardening: fused words like milk500g, 2banana, 0.5kg, 500ml, aadha/ek/do, aur, meal 2 me dalo and more all read correctly now. Full audit pass \u2014 no more glitches from how you type."
+    "Forgotten meal? Now you can backdate: say yesterday or a date and the meal saves to that day, not today."
   ]
 }
