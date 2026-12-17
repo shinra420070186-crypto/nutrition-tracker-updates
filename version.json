@@ -1,15 +1,15 @@
 {
-  "versionName": "2.149",
-  "versionCode": 151,
-  "baseCode": 150,
-  "patchUrl": "https://raw.githubusercontent.com/shinra420070186-crypto/nutrition-tracker-updates/main/patches/v2.148-to-v2.149.patch",
-  "patchMirrorUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.149/v2.148-to-v2.149.patch",
-  "patchSha256": "17a8de905d1a2391cf73eaab4e8624cf856a5f8ba04b15f992c9ecc2a6e8f1d6",
-  "patchSize": 1422291,
-  "apkUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.149/Nutrition-Tracker-v2.149.apk",
-  "apkSha256": "0f7eadf3fae324a51f46537582aa3cdf41f7b19dfc31b185e25115cc4eca5f33",
-  "apkSize": 5733520,
+  "versionName": "2.150",
+  "versionCode": 152,
+  "baseCode": 151,
+  "patchUrl": "https://raw.githubusercontent.com/shinra420070186-crypto/nutrition-tracker-updates/main/patches/v2.149-to-v2.150.patch",
+  "patchMirrorUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.150/v2.149-to-v2.150.patch",
+  "patchSha256": "ef8448006846da8e51423e59a2649c87370b4bd99abf9653e623f203d318a21b",
+  "patchSize": 1414986,
+  "apkUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.150/Nutrition-Tracker-v2.150.apk",
+  "apkSha256": "8f331e8e8434523e438dca107a2ed29014124b34e20a581b695d7c6959d30d90",
+  "apkSize": 5737616,
   "notes": [
-    "Forgotten meal? Now you can backdate: say yesterday or a date and the meal saves to that day, not today."
+    "Date fix: dec-16 and every other date spelling now backdates correctly, no more couldn't-match question."
   ]
 }
