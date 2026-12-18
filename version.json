@@ -1,17 +1,15 @@
 {
-  "versionName": "2.151",
-  "versionCode": 153,
-  "baseCode": 152,
-  "patchUrl": "https://raw.githubusercontent.com/shinra420070186-crypto/nutrition-tracker-updates/main/patches/v2.150-to-v2.151.patch",
-  "patchMirrorUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.151/v2.150-to-v2.151.patch",
-  "patchSha256": "af355ace94d3a4f67269e635848fc42da68ba9f7a295ef32b6ceae01a8becb8d",
-  "patchSize": 1423544,
-  "apkUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.151/Nutrition-Tracker-v2.151.apk",
-  "apkSha256": "377cde3604c76eaafc6a678bcf4d183dcd7e3512b43316e655539d49ab44b520",
-  "apkSize": 5737616,
+  "versionName": "2.152",
+  "versionCode": 154,
+  "baseCode": 153,
+  "patchUrl": "https://raw.githubusercontent.com/shinra420070186-crypto/nutrition-tracker-updates/main/patches/v2.151-to-v2.152.patch",
+  "patchMirrorUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.152/v2.151-to-v2.152.patch",
+  "patchSha256": "888bbf50553cdfdf31a3dc32c67fc53d60bdd04ad7203df5675578581f70a4fc",
+  "patchSize": 1423448,
+  "apkUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.152/Nutrition-Tracker-v2.152.apk",
+  "apkSha256": "f5650ecbdd9075aa23e13be44954e2940a4947874bc82aaa8e218dfc9cc26cb0",
+  "apkSize": 5741712,
   "notes": [
-    "Fix: '300g banana unpeeled 10g soya chunks' no longer asks which food banana unpeeled is",
-    "Peel/shell descriptors (peeled/unpeeled, with/without peel, chilka sahit/bina chilka, egg with shell) are weight-state, never food identity",
-    "300g unpeeled banana counts 195g edible, shown on the sheet as '300 g unpeeled \u2192 195 g counted (peel removed)'"
+    "Weight tiles fixed: Growth per week (28-day trend, unlogged days count as time) and Average last 7 days (calendar week)."
   ]
 }
