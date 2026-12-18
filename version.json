@@ -1,15 +1,15 @@
 {
-  "versionName": "2.152",
-  "versionCode": 154,
-  "baseCode": 153,
-  "patchUrl": "https://raw.githubusercontent.com/shinra420070186-crypto/nutrition-tracker-updates/main/patches/v2.151-to-v2.152.patch",
-  "patchMirrorUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.152/v2.151-to-v2.152.patch",
-  "patchSha256": "888bbf50553cdfdf31a3dc32c67fc53d60bdd04ad7203df5675578581f70a4fc",
-  "patchSize": 1423448,
-  "apkUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.152/Nutrition-Tracker-v2.152.apk",
-  "apkSha256": "f5650ecbdd9075aa23e13be44954e2940a4947874bc82aaa8e218dfc9cc26cb0",
+  "versionName": "2.153",
+  "versionCode": 155,
+  "baseCode": 154,
+  "patchUrl": "https://raw.githubusercontent.com/shinra420070186-crypto/nutrition-tracker-updates/main/patches/v2.152-to-v2.153.patch",
+  "patchMirrorUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.153/v2.152-to-v2.153.patch",
+  "patchSha256": "e1cc6bebee9c38b751d6b6db435bb6ff8818d775555ccf4d103fc02b77e99971",
+  "patchSize": 1421945,
+  "apkUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.153/Nutrition-Tracker-v2.153.apk",
+  "apkSha256": "92b02081dd908609f87045f0d6c136a4edfa97d602523b9146a1d4daa50adc84",
   "apkSize": 5741712,
   "notes": [
-    "Weight tiles fixed: Growth per week (28-day trend, unlogged days count as time) and Average last 7 days (calendar week)."
+    "Amount fix: flax seeds 10g banana 280g now binds correctly, peel card shows 280g."
   ]
 }
