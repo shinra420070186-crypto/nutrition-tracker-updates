@@ -1,15 +1,15 @@
 {
-  "versionName": "2.153",
-  "versionCode": 155,
-  "baseCode": 154,
-  "patchUrl": "https://raw.githubusercontent.com/shinra420070186-crypto/nutrition-tracker-updates/main/patches/v2.152-to-v2.153.patch",
-  "patchMirrorUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.153/v2.152-to-v2.153.patch",
-  "patchSha256": "e1cc6bebee9c38b751d6b6db435bb6ff8818d775555ccf4d103fc02b77e99971",
-  "patchSize": 1421945,
-  "apkUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.153/Nutrition-Tracker-v2.153.apk",
-  "apkSha256": "92b02081dd908609f87045f0d6c136a4edfa97d602523b9146a1d4daa50adc84",
-  "apkSize": 5741712,
+  "versionName": "2.154",
+  "versionCode": 156,
+  "baseCode": 155,
+  "patchUrl": "https://raw.githubusercontent.com/shinra420070186-crypto/nutrition-tracker-updates/main/patches/v2.153-to-v2.154.patch",
+  "patchMirrorUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.154/v2.153-to-v2.154.patch",
+  "patchSha256": "4ada305100cd2838637a566036a0a6e901d0b878633ad7a82b470c8f21526ffe",
+  "patchSize": 1445269,
+  "apkUrl": "https://github.com/shinra420070186-crypto/nutrition-tracker-updates/releases/download/v2.154/Nutrition-Tracker-v2.154.apk",
+  "apkSha256": "147d53bfd3188ebfab07d0a345463308ed0ef18ec8047a1361654040f038f7f9",
+  "apkSize": 5758096,
   "notes": [
-    "Amount fix: flax seeds 10g banana 280g now binds correctly, peel card shows 280g."
+    "Saved foods now log locally without AI; questions and sentence-foods can never open a sheet."
   ]
 }
